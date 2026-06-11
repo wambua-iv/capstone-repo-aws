@@ -1,0 +1,9 @@
+### Canary release strategy
+
+Traffic Shifting Progression
+Run a CI/CD automation pieline that weighs values dynamically at the routing boundary using a linear progressive staircase profile with a 1-hour observation window:
+
+	Phase 1 (Day 0, Min 0): 10% Canary / 90% Stable
+	Phase 2 (Day 0, Min 20): 25% Canary / 75% Stable
+	Phase 3 (Day 0, Min 40): 50% Canary / 50% Stable
+	Phase 4 (Day 0, Min 60): 100% Canary =>Promoted to Stable
